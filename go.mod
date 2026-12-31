@@ -3,7 +3,7 @@ module github.com/dzahariev/taskboard
 go 1.27.0
 
 require (
-	github.com/Nerzal/gocloak/v15 v15.2.0
+	github.com/Nerzal/gocloak/v15 v15.3.0
 	github.com/gofrs/uuid/v5 v5.5.1
 	github.com/gorilla/mux v1.8.1
 )
