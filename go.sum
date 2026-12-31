@@ -1,5 +1,5 @@
-github.com/Nerzal/gocloak/v15 v15.2.0 h1:wihglWS1IjrenkHjRArGl6ETfW66nMFirJWhIna5eJ0=
-github.com/Nerzal/gocloak/v15 v15.2.0/go.mod h1:QaweNqN1YocgnTrn43r6n0NTc/x6Pn5HLK9+2exdWhQ=
+github.com/Nerzal/gocloak/v15 v15.3.0 h1:KePTRr+jtsDQ69BzRaDB2J3/ztb3g6v1aUkEj40tohs=
+github.com/Nerzal/gocloak/v15 v15.3.0/go.mod h1:QaweNqN1YocgnTrn43r6n0NTc/x6Pn5HLK9+2exdWhQ=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=
 github.com/cespare/xxhash/v2 v2.3.0/go.mod h1:VGX0DQ3Q6kWi7AoAeZDth3/j3BFtOZR5XLFGgcrjCOs=
 github.com/go-logr/logr v1.2.2/go.mod h1:jdQByPbusPIv2/zmleS9BjJVeZ6kBagPoEUsqbVz/1A=
